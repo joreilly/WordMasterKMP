@@ -23,7 +23,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
-          java-version: 17
+          java-version: 25
       - uses: gradle/actions/setup-gradle@v6
       - name: Build Android client
         run: ./gradlew assembleDebug
@@ -40,7 +40,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
-          java-version: 17
+          java-version: 25
       - uses: gradle/actions/setup-gradle@v6
 
       # Without this the runner user can't open /dev/kvm, so the emulator falls back to
