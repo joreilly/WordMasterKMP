@@ -10,7 +10,7 @@ android-targetSdk = "37"
 androidx-activityCompose = "1.13.0"
 androidxComposeBom = "2026.06.01"
 compose-plugin = "1.12.2"
-okio = "3.17.0"
+okio = "3.19.0"
 junit = "4.13.2"
 androidxLifecycle = "2.11.0"
 
